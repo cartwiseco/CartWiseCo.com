@@ -31,11 +31,11 @@ export default function AboutPage() {
 
           <div className="rounded-[2rem] border border-white/[0.08] bg-white/[0.03] p-8">
             <h2 className="font-display text-2xl font-semibold">Founder</h2>
-            <p className="mt-4 text-xl font-semibold text-white">A. Patel</p>
+            <p className="mt-4 text-xl font-semibold text-white">R. Patel</p>
             <p className="mt-2 text-sm uppercase tracking-[0.18em] text-white/40">Cart Wise Co</p>
             <div className="mt-7 space-y-4 text-sm leading-relaxed text-white/65">
               <p className="flex gap-3"><MapPin size={18} className="mt-0.5 shrink-0 text-[#FB923C]" />Office No. 357, 3rd Floor, Exxoniic Mall, Jahangir Pura, Surat, Gujarat 395005</p>
-              <p className="flex gap-3"><Phone size={18} className="mt-0.5 shrink-0 text-[#FB923C]" /><a href="tel:+919408216171" className="hover:text-white">{WA_DISPLAY}</a></p>
+              <p className="flex gap-3"><Phone size={18} className="mt-0.5 shrink-0 text-[#FB923C]" /><a href="tel:+919510753765" className="hover:text-white">{WA_DISPLAY}</a></p>
               <p className="flex gap-3"><Mail size={18} className="mt-0.5 shrink-0 text-[#FB923C]" /><a href="mailto:official.cartwiseco@gmail.com" className="hover:text-white">official.cartwiseco@gmail.com</a></p>
               <p className="pl-8">Business hours: Monday to Friday, 9:00 AM to 6:00 PM</p>
               <a href={wa('Hi CartWiseCo, I would like to know more about your work and team.')} target="_blank" rel="noreferrer" className="mt-6 inline-flex rounded-full gradient-bg px-5 py-3 text-sm font-semibold text-white">Talk to us on WhatsApp</a>

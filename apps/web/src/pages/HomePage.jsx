@@ -391,8 +391,8 @@ export default function HomePage() {
                                 </p>
 
                                 <div className="mt-8">
-                                    <p className="font-display text-2xl italic text-white/90">A. Patel</p>
-                                    <p className="mt-1 text-sm font-semibold text-white">A. Patel</p>
+                                    <p className="font-display text-2xl italic text-white/90">R. Patel</p>
+                                    <p className="mt-1 text-sm font-semibold text-white">R. Patel</p>
                                     <p className="text-xs text-white/45">Founder, CartWiseCo</p>
                                 </div>
                             </div>
@@ -508,7 +508,7 @@ export default function HomePage() {
                         />
                         <div className="mt-8 space-y-4 text-sm leading-relaxed text-white/65">
                             <p className="flex gap-3"><MapPin size={18} className="mt-0.5 shrink-0 text-[#FB923C]" />Office No. 357, 3rd Floor, Exxoniic Mall, Jahangir Pura, Surat, Gujarat 395005</p>
-                            <p className="flex gap-3"><Phone size={18} className="mt-0.5 shrink-0 text-[#FB923C]" /><a href="tel:+919408216171" className="hover:text-white">{WA_DISPLAY}</a></p>
+                            <p className="flex gap-3"><Phone size={18} className="mt-0.5 shrink-0 text-[#FB923C]" /><a href="tel:+919510753765" className="hover:text-white">{WA_DISPLAY}</a></p>
                             <p className="flex gap-3"><Mail size={18} className="mt-0.5 shrink-0 text-[#FB923C]" /><a href="mailto:official.cartwiseco@gmail.com" className="hover:text-white">official.cartwiseco@gmail.com</a></p>
                             <p className="pl-8">Business hours: Monday to Friday, 9:00 AM to 6:00 PM</p>
                         </div>

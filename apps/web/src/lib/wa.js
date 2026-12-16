@@ -1,5 +1,5 @@
-export const WA_NUMBER = '919408216171';
-export const WA_DISPLAY = '+91 94082 16171';
+export const WA_NUMBER = '919510753765';
+export const WA_DISPLAY = '+91 95107 53765';
 
 export function wa(message) {
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;

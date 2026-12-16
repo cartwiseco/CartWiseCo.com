@@ -168,8 +168,8 @@ export default function Layout() {
                   </a>
                 </li>
                 <li>
-                  <a href="tel:+919408216171" className="font-mono-num inline-flex items-center gap-2 text-sm text-white/65 transition-colors hover:text-white">
-                    <span>+91 94082 16171</span>
+                  <a href="tel:+919510753765" className="font-mono-num inline-flex items-center gap-2 text-sm text-white/65 transition-colors hover:text-white">
+                    <span>+91 95107 53765</span>
                   </a>
                 </li>
                 <li className="text-sm leading-relaxed text-white/65">

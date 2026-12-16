@@ -34,7 +34,7 @@ export default function BlogPostPage() {
         <div className="mt-12 rounded-[2rem] gradient-bg p-8 text-center">
           <h2 className="text-3xl font-bold text-white">Need a clearer route to your own store?</h2>
           <p className="mx-auto mt-4 max-w-xl text-sm text-white/80">We help marketplace sellers move onto a direct-to-consumer platform that keeps more margin and builds long-term brand value.</p>
-          <a href="https://wa.me/919408216171?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20moving%20my%20business%20to%20my%20own%20store." target="_blank" rel="noreferrer" className="mt-6 inline-flex rounded-full bg-white px-8 py-4 text-sm font-semibold text-[#0B0B14]">Talk to Cart Wise Co</a>
+          <a href="https://wa.me/919510753765?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20moving%20my%20business%20to%20my%20own%20store." target="_blank" rel="noreferrer" className="mt-6 inline-flex rounded-full bg-white px-8 py-4 text-sm font-semibold text-[#0B0B14]">Talk to Cart Wise Co</a>
         </div>
       </div>
     </div>
